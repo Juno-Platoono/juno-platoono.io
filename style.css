@@ -1,0 +1,239 @@
+
+img {
+    max-width: 100%;
+}
+
+body {
+    background-image: url(img/bg/wavebg_2.jpg);
+    background-repeat: repeat;
+    background-size:750px,750px;  
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0;
+    
+        
+}
+
+h1 {
+        margin: 0;
+        padding: 3%;
+        padding-bottom: 1%;
+        padding-top: 3%;
+      }
+
+h2 {
+    margin: 0;
+        padding: 3%;
+        padding-bottom: 1%;
+        padding-top: 3%;
+}
+p {
+  margin: 0;
+  padding: 5%;
+  padding-bottom: 0%;
+  padding-top: 0%;
+}
+ .header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 150px;
+    font-size: 50px;
+    background: linear-gradient(#110599,#261071);
+ }
+/*=================
+    MENU BUTTONS
+===================*/
+.navbar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 60px;
+    background: linear-gradient(#dac654,#cfc231,#a69a17);
+    padding: 0px;
+}
+.my-menu a {
+    display: inline-block;
+    width: 200px;
+    height: 40px;
+    line-height: 40px;
+    text-decoration: none;
+    text-align: center;
+    background: rgb(5, 5, 82);
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    font-size: 15px;
+    position: relative;
+    z-index: 1;
+    border-radius: 6px;
+    margin-right: 10px;
+}
+
+.my-menu a::before {
+    display: inline-block;
+    position: absolute;
+    left:0px;
+    height: 20px;
+    width: 100%;
+    background: #002069;
+    content: " ";
+    z-index: 1;
+    border-top-left-radius: 6px;
+    border-top-right-radius: 6px;
+
+}
+
+.my-menu a:hover {
+    background: #00009c;
+    
+}
+
+.my-menu a:hover::before {
+    background: #1515ec;
+}
+
+.menu-text {
+    position: relative;
+    z-index: 2; 
+    padding-top: 0px;
+}
+
+.side-menu a {
+    display: block;
+    width: 200px;
+    height: 40px;
+    line-height: 40px;
+    text-decoration: none;
+    text-align: center;
+    background: #90350b;
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+    font-size: 15px;
+    position: relative;
+    justify-self: center;
+    z-index: 1;
+    border-radius: 6px;
+    margin-right: 10px;
+    margin-bottom: 5px;
+}
+.side-menu a::before {
+    display: block;
+    position: absolute;
+    left:0px;
+    height: 20px;
+    width: 100%;
+    background: #b44512;
+    content: " ";
+    z-index: 1;
+    border-top-left-radius: 6px;
+    border-top-right-radius: 6px;
+
+}
+
+.side-menu a:hover {
+    background: #00009c;
+    
+}
+
+.side-menu a:hover::before {
+    background: #1515ec;
+}
+
+.side-jumpto a {
+  
+  color: rgb(0, 0, 0);
+  font-size: x-large;
+  padding: 5%;
+  text-decoration: none;
+  
+
+}
+.side-jumpto img {
+  max-width: 5%;
+}
+
+/* .card:hover {
+  animation: pulse 0.6s ease-in-out;
+} */
+
+@keyframes home {
+   0%   {top: 0px;}
+  25%  {top: 200px;}
+  75%  {top: 50px}
+  100% {top: 100px;} 
+}
+
+
+
+/*
+.container {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center; }
+.home {
+    font-size: 20px;
+    background-color:#002069;   
+    color: white;
+    padding: 20px;
+    border:#7ab51c 5px dashed;    
+    
+} 
+*/
+/*===================
+    building blocks
+=====================*/
+.wrapper {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.left-sidebar,
+.right-sidebar,
+.main-content {
+  display: flex;
+  flex-direction: column;
+  align-items: left;
+  text-align: left;
+  padding: 20px;
+}
+
+.left-sidebar,
+.right-sidebar {
+  width: 15%;
+ background: linear-gradient(#e4e7fa,#d0c8eb);
+ color:rgb(0, 0, 0);
+}
+
+.main-content {
+  position: relative;
+  width: 70%;
+  background:linear-gradient(#e4e7fa,#d0c8eb);
+  color: rgb(0, 0, 0);
+}
+
+.big-main-content {
+  position: relative;
+  width: 75%;
+  background:linear-gradient(#e4e7fa,#d0c8eb);
+  color: rgb(0, 0, 0);
+  border:#18903a 3px;
+}
+
+.big-left-sidebar,
+.big-right-sidebar {
+  width: 25%;
+ background: linear-gradient(#b7aed0,#9e96b9,#9491ba);
+ color:rgb(0, 0, 0);
+ padding-bottom: 5%;
+}
+
+.footer {
+  position: relative;
+  background:linear-gradient(#e4e7fa,#d0c8eb);
+  text-align: center;
+  color: rgb(0, 0, 0);
+  font-size: 20px;
+  border:#18903a 3px;
+}   

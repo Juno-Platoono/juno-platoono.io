@@ -16,23 +16,31 @@ body {
 
 h1 {
         margin: 0;
-        padding: 3%;
+        color: #493a7c;
         padding-bottom: 1%;
         padding-top: 3%;
       }
 
 h2 {
     margin: 0;
-        padding: 3%;
+        
         padding-bottom: 1%;
         padding-top: 3%;
+        color: #493a7c;
+        
 }
 p {
   margin: 0;
-  padding: 5%;
   padding-bottom: 0%;
   padding-top: 0%;
+  text-indent: 20px;
+  font-size: large;
 }
+a {
+    color: #261071;
+    text-decoration:none;
+}
+
  .header {
     display: flex;
     justify-content: center;
@@ -49,7 +57,7 @@ p {
     justify-content: center;
     align-items: center;
     height: 60px;
-    background: linear-gradient(#dac654,#cfc231,#a69a17);
+    background: linear-gradient(#b784d9);
     padding: 0px;
 }
 .my-menu a {
@@ -215,6 +223,9 @@ p {
 
 .big-main-content {
   position: relative;
+  padding-left: 4%;
+  padding-bottom: 2%;
+  padding-right: 4%;
   width: 75%;
   background:linear-gradient(#e4e7fa,#d0c8eb);
   color: rgb(0, 0, 0);
@@ -227,6 +238,8 @@ p {
  background: linear-gradient(#b7aed0,#9e96b9,#9491ba);
  color:rgb(0, 0, 0);
  padding-bottom: 5%;
+ padding-left: 2%;
+ padding-right: 1%;
 }
 
 .footer {
@@ -237,3 +250,50 @@ p {
   font-size: 20px;
   border:#18903a 3px;
 }   
+.side-by-side-pics{
+    display: grid;
+    width: 100%;
+    padding: auto;
+    grid-template-columns: repeat(2,1fr);
+    grid-template-rows: max-content max-content;
+    align-items: start;
+  height: 370px;
+  overflow-y: scroll;     /* shortens table and makes it scroll*/
+  overflow-x: auto
+}
+   
+/*table*/
+.tg{
+    border-collapse:collapse;
+    margin: 16px 0;
+}
+.tg td{
+    border:0 solid rgb(154, 145, 203);
+    padding:10px 5px;
+    text-align:left;
+    vertical-align:top;
+    word-break:normal}
+    
+
+.tg th{
+    border:0 solid rgb(154, 145, 203);
+    font-weight:normal;
+    padding:10px 5px;
+    text-align:left;
+    vertical-align:top;
+    word-break:normal;
+
+}
+
+.tg .tg-ypnk{
+    border-width:1px;
+    font-weight:bold;
+    background-color:#b1abe0 ;
+}
+
+.tg .tg-khey{
+    border-width:1px;
+    vertical-align:middle;
+    background-color: #d2c9ed;
+}
+

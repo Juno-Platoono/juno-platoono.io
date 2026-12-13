@@ -29,7 +29,7 @@
 <div class="wrapper">
     <div class="big-main-content">
      <h1>Final LIN-301 Project</h1>
-     <p>This page is dedicated to the final project in Computation for linguists.<br><br></p>
+     <p>This page is dedicated to the final project in Computation for linguists. This project uses python and pandas to analyze /l/ and /ɬ/ (written as 'l' and 'll') as they appear in a welsh text. The rate of appearance and environment in which they appear are calculated and graphed. looking at both the specific characters preceding and following the phonemes and the overall CV structure. <br><b>The core question:</b> Do /l/ and /ɬ/ follow similar phonological rules? If not, what different patterns do they follow?</p>
 
      <h2>Dataset</h2>
 
@@ -38,11 +38,47 @@
               This text is available through project Gutenberg, but I found the poem through <a href="https://maryjones.us/ctexts/a01b.html">THIS</a> site.
                I choose it for its length, though the poem itself does have an interesting history if <a href="https://en.wikipedia.org/wiki/Y_Gododdin">you're into that kind of thing.</a>
         </p>
-
-    <h2>Tables</h2>
-
-    <h2>Explanation of tables</h2>
+    <h2>Methods</h2>
+    <p>I ran a python script that found each instance of ‘l’ and ‘ll’ in the text. I then took those instances and ran code to find the letters that followed and preceded them. Then using a tool called pandas, I made the tables bellow.  After I had the letters surrounding ‘l’ and ‘ll’ I made another table containing the pattern of consonants and vowels. All charts reflecting these tables were made with matplotlib.</p>
+    <h2>Surrounding environments</h2>
+    <div class="side-by-side-pics">
+    <img src="img/tables/ll-environ.jpg">
+    <img src="img/tables/l-environ.jpg">
     </div>
+    <h2>Explanation of tables</h2>
+    <p>The tables above show all characters that precede and follow 'l' and 'll', aswell as the number of times that each specific combination appeared. As you can see, ‘l’ appears in many more contexts than ‘ll’. It also appears more often overall in the text.</p>
+    <p>
+      <br> A few other interesting patterns:
+        <ul>
+            <li>when ‘ll’ begins a word it is always followed by a vowel (or sonorant consonant like ‘w’)</li>
+            <li>when ‘ll’ ends a word is it always preceded by a vowel (or sonorant consonant)</li>
+            <li>there is greater variation in the preceding letters than following letters around ‘l’ </li>
+            <li>'ll' is far more likely to start a word than 'l'</li>
+        </ul><br></p>
+      <p>  below are some bar charts reflecting the above tables. these should be a bit more readable.
+
+
+    </p>
+    <img src="img/charts/before-chart.png">
+    <img src="img/charts/after-chart.png">
+
+    <h2>Consonant Vowel Patterns</h2>
+    <img src="img/tables/cvc-pattern.jpg">
+    
+    <h2>Explanation of table</h2>
+    <p>here is the breakdown of consonant vowel patterns. C stands for Consonant, V for Vowel, and # stands for a word boundary. ‘l’ and ‘ll’ will always be in the middle, so the middle will always be C. “ll” only counts for one C because it represents one phoneme. So here ‘glo’ = CCV ‘allt’ = VCC.</p>
+    <p>Again, you'll see that 'l' is far more comfortable around consonants than 'll' is. below is another chart reflecting the table above.</p>
+    
+    <img src="img/charts/cv-chart.png">
+
+    <h2>Results</h2>
+    <p><b>To answer the key questions posed at the beginning:</b>/l/ and /ɬ/ follow seem to follow different phonological rules and appear in different phonological environments. /ɬ/ is more common at the beginning of words and is more strictly tied to vowels. /l/ appears in a wider variety of contexts and is used more frequently in general.
+</p>
+
+    <h2>Project Files</h2>
+    <p>Code: <a href="https://github.com/Juno-Platoono/Lin-301/blob/main/course_project/project1_murphy_david.qmd">Component 1</a>, <a href="https://github.com/Juno-Platoono/Lin-301/blob/main/course_project/project2_murphy_david.qmd">Component 2</a>, <a href="https://github.com/Juno-Platoono/Lin-301/blob/main/course_project/project3_murphy_david.html">Component 3</a></p>
+    <p>write-up pending</p>
+</div>
 
  <div class="big-right-sidebar">
  <img src="img/straybits/portrait_research.png" alt="a simple cartoon portrait of a man with short hair, large glasses, a labcoat, and clipboard.">

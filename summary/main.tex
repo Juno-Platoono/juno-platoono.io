@@ -1,0 +1,70 @@
+\documentclass[12pt,letterpaper]{article}
+
+% ============================================
+% COMPILE WITH XeLaTeX! (Menu -> Compiler -> XeLaTeX)
+% ============================================
+
+\usepackage[margin=1in]{geometry}
+
+% Fonts: fontspec lets us pick a font that has IPA symbols
+\usepackage{fontspec}
+\setmainfont{Charis SIL}
+
+% Phonological rules
+\usepackage{phonrule}
+
+% Colors, for shading in tables
+\usepackage[table]{xcolor}
+
+% Extra symbols, like the pointing hand
+\usepackage{pifont}
+
+% Trees
+\usepackage[linguistics]{forest}
+
+\usepackage{graphicx}
+\graphicspath{ {./images/} }
+
+% Numbered examples and interlinear glosses
+% (gb4e has to be loaded LAST!)
+\usepackage{gb4e}
+\title{Contrasting Environments of Lateral Fricatives and Lateral Approximants in Welsh.} 
+\author{David Murphy}
+\date{December 2026}
+
+\begin{document}
+
+\maketitle
+\begin{center}
+\textbf{Abstract}\\
+\end{center}
+\begingroup
+\leftskip=1cm
+\rightskip=1cm
+This paper examines the phonological environments of the Welsh lateral approximant /l/ and the voiceless lateral fricative /ɬ/, looking at how much these two phonemes share similar distributional patterns. Using the medieval Welsh poem Y Gododdin as a corpus, this study employs Python, Pandas, and Matplotlib to analyze the frequency and phonological environments of each phoneme. The analysis looks at both the individual letters preceding and following each phoneme and their broader consonant-vowel (CV) structures. The results indicate notable differences in the distribution of /l/ and /ɬ/. The approximant /l/ occurs more frequently and appears in a wider variety of phonological environments, particularly in contexts involving adjacent consonants. In contrast, /ɬ/ demonstrates a more restricted distribution, occurring more frequently at the beginnings of words and showing a stronger association with vowel environments. These findings suggest that, despite their shared place of articulation, Welsh /l/ and /ɬ/ exhibit distinct distributional patterns within the corpus.
+
+\endgroup
+
+
+\section{Introduction}
+\quad Welsh contains the phonemes /l/ and /ɬ/. In Welsh orthography, these are represented as "l" and "ll". I have always been interested by the connection drawn between /l/ and /ɬ/. Even in IPA (International Phonetic Alphabet) /ɬ/ is a modified version of the character "l". This begs the question: How similar are these phonemes in function?
+This project uses python and pandas to analyze /l/ and /ɬ/ as they appear in the welsh text “Y Gododdin” and matplotlib  The rate of appearance and environment in which they appear are calculated and graphed. Looking at both the specific characters preceding and following the phonemes and the overall CV structure. In short, do /l/ and /ɬ/ follow similar phonological rules? If not, what different patterns do they follow?
+
+
+\section{Data and Methods}
+\quad "Y Gododdin”, an elegiac welsh poem from the ~7th-11th century. This text is available through project Gutenberg and was chosen for its length. This text was analyzed using Python code to search through the text for "l" and "ll", and to find the letters that followed and preceded them. The Python package "Pandas" was used to take this data and store it in a dataframe for analysis. Matplotlib was used to create charts based off the data in the dataframe. 
+
+\section{Results}
+
+\includegraphics[]{images/bothofem-sm.jpg}
+\begin{center}
+Figure 1.       \hspace{5cm} Figure 2.
+\end{center}
+\quad Figs. 1 and 2 are the breakdown of consonant vowel patterns. C stands for Consonant, V stands for vowel, and \# stands for a word boundary. ‘l’ and ‘ll’ will always be in the middle, so the middle will always be C. “ll” only counts as C because it represents one phoneme. e.g. ‘glo’ = CCV ‘allt’ = VCC.
+
+ ‘l’ appears in many more contexts than ‘ll’. It also appears more often overall in the text. There is greater variation in the preceding letters than in the following letters around ‘l’. 'll' is far more likely to start a word than 'l'.'l' is far more comfortable around consonants than 'll' is.
+
+\section{Discussion}
+
+\quad /l/ and /ɬ/ follow seem to follow different phonological rules and appear in different phonological environments. /ɬ/ is more common at the beginning of words and is more strictly tied to vowels. /l/ appears in a wider variety of contexts and is used more frequently in general.
+\end{document}

@@ -38,7 +38,6 @@ p {
 }
 a {
     color: #261071;
-    text-decoration:none;
 }
 
  .header {
@@ -297,3 +296,8 @@ a {
     background-color: #d2c9ed;
 }
 
+.inset_txt, html, body {
+  height: 100%;
+  width: 100%;
+  aspect-ratio: 4/3;
+}
